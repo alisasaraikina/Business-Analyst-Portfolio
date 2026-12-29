@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебный командный проект: проектирование интеллектуального поиска товаров по изображениям для Avito.">
+  <title>Avito — интеллектуальный поиск по фото | Алиса Сарайкина</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html">Алиса<span class="wordmark-dot">.</span></a>
+      <nav aria-label="Основная навигация"><a href="index.html#projects">Проекты</a><a href="index.html#about">Обо мне</a><a href="index.html#skills">Компетенции</a><a href="index.html#education">Образование</a></nav>
+      <a class="header-cta" href="index.html#contact">Контакты <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main" class="shell case-main">
+    <a class="back-link" href="index.html#projects">← Все проекты</a>
+    <section class="case-hero">
+      <div>
+        <div class="project-meta"><span>Командный учебный проект</span><span>Июль 2026</span></div>
+        <h1>Avito —<br><em>поиск по фото</em></h1>
+        <p class="lead">Аналитическое проектирование функции визуального поиска для маркетплейса, учитывающее потребности покупателей и требования к приватности фотографий.</p>
+        <div class="tags"><span>Product Discovery</span><span>Requirements Engineering</span><span>BPMN 2.0</span><span>Figma</span></div>
+      </div>
+      <div class="case-summary">
+        <div><span class="profile-label">Команда</span><strong>6 человек</strong></div>
+        <div><span class="profile-label">Итоговая оценка</span><strong>20/20</strong></div>
+        <div><span class="profile-label">Контекст</span><strong>Электив по бизнес-анализу</strong></div>
+      </div>
+    </section>
+    <section class="case-section" aria-labelledby="overview"><h2 id="overview">Контекст проекта</h2><p>Команда исследовала сценарии поиска и оценки товаров, а также обращения в поддержку на Avito. Целью было выявить потенциальные улучшения, выбрать перспективную гипотезу и подготовить аналитические артефакты для возможной реализации.</p><div class="stats-grid"><div><strong>10</strong><span>начальных идей</span></div><div><strong>3</strong><span>гипотезы</span></div><div><strong>12</strong><span>бизнес-правил</span></div><div><strong>20</strong><span>функциональных требований</span></div></div></section>
+    <section class="case-section" aria-labelledby="hypotheses"><h2 id="hypotheses">Исследование и выбор гипотезы</h2><p>Команда сформулировала три гипотезы и обсудила их с другой учебной командой, пользовавшейся маркетплейсом.</p>
+      <div class="hypothesis-grid">
+        <article><span class="hypo-label">H1</span><h3>AI-поддержка</h3><p>Ускорить получение ответов на типовые вопросы.</p><span class="outcome">Подтверждена в интервью</span></article>
+        <article><span class="hypo-label">H2</span><h3>Сравнение цен</h3><p>Упростить оценку адекватности цены товара.</p><span class="outcome">Подтверждена в интервью</span></article>
+        <article class="chosen"><span class="hypo-label">H3 · Выбрана для разработки</span><h3>Поиск по фото</h3><p>Помочь находить товары, когда пользователь не знает их точного названия.</p><span class="outcome">Частично подтверждена</span></article>
+      </div>
+      <div class="insight"><strong>Ключевое наблюдение</strong><p>Респонденты увидели ценность визуального поиска, но выразили опасения о конфиденциальности загружаемых изображений. Это стало основанием для требований к обработке и хранению фотографий.</p></div>
+    </section>
+    <section class="case-section" aria-labelledby="artifacts"><h2 id="artifacts">Аналитические артефакты</h2><p>Работа последовательно развивалась на протяжении семи домашних заданий.</p>
+      <div class="artifact-list">
+        <article><h3>Customer Interview</h3><p>Формирование гипотез и сбор качественной обратной связи.</p></article>
+        <article><h3>Use Cases</h3><p>Три взаимосвязанных пользовательских сценария, альтернативные потоки и исключения.</p></article>
+        <article><h3>Business Rules</h3><p>Двенадцать правил для поиска, сравнения цен и поддержки.</p></article>
+        <article><h3>Functional Requirements</h3><p>Двадцать требований с идентификаторами и матрицей трассируемости по Use Cases.</p></article>
+        <article><h3>BPMN 2.0</h3><p>Модель процесса поиска по фото с распределением действий пользователя и системы.</p></article>
+        <article><h3>Dialog Map & Prototype</h3><p>Карта переходов и низкодетализированный прототип пользовательского сценария.</p></article>
+        <article><h3>Requirements Prioritization</h3><p>Матрицы зависимостей и приоритизация требований по трёхуровневой шкале.</p></article>
+      </div>
+    </section>
+    <section class="case-section" aria-labelledby="flow"><h2 id="flow">Предлагаемое решение</h2><p>Концептуальный пользовательский путь для поиска товара по фотографии.</p>
+      <ol class="journey"><li><strong>Запуск поиска</strong><span>Пользователь выбирает поиск по изображению.</span></li><li><strong>Загрузка</strong><span>Делает снимок или выбирает фото.</span></li><li><strong>Распознавание</strong><span>Система анализирует изображение.</span></li><li><strong>Выдача</strong><span>Показывает визуально похожие объявления.</span></li></ol>
+      <p class="muted">Упрощённое описание сценария, не оригинальная диаграмма BPMN.</p>
+    </section>
+    <section class="case-section" aria-labelledby="limitations"><h2 id="limitations">Результат и ограничения</h2><p>Команда подготовила комплект аналитической документации и прототип, позволившие представить предлагаемое решение и его требования. Проект получил 20/20.</p><ul class="plain-list"><li>Исследование проводилось в учебной среде и с ограниченной группой респондентов.</li><li>Функция не была внедрена в рамках проекта; изменение конверсии и времени поиска не измерялось.</li><li>Индивидуальный вклад и исходные артефакты будут добавлены после уточнения.</li></ul></section>
+    <div class="case-bottom"><a class="button secondary" href="index.html#projects">← Вернуться к проектам</a></div>
+  </main>
+  <footer class="footer"><div class="shell"><span>Алиса Сарайкина</span><a href="#main">Наверх ↑</a></div></footer>
+</body>
+</html>
